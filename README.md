@@ -1,1 +1,2 @@
 # calcolatrice--martelli
+inizializzazione calcolatrice
